@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  color: #f4f1ea;
+  background: #111217;
+  font-family: "Montserrat", "Aptos", "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 74% 12%, rgba(255, 81, 72, 0.15), transparent 25rem),
+    radial-gradient(circle at 14% 8%, rgba(96, 165, 250, 0.08), transparent 24rem),
+    linear-gradient(180deg, #15171d 0%, #111217 45%, #101115 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: linear-gradient(to bottom, transparent, black 20%, black 82%, transparent);
+}
+
+button,
+a {
+  font: inherit;
+}
